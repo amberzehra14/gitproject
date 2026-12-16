@@ -1,0 +1,2 @@
+name = "zehra"
+print(name)
